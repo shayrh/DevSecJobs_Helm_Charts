@@ -1,0 +1,11 @@
+image:
+  repository: yourdockerhub/backend
+  tag: latest
+
+replicaCount: 2
+
+service:
+  type: ClusterIP
+  port: 5001
+
+containerPort: 5001

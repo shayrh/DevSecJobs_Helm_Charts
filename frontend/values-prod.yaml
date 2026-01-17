@@ -1,0 +1,11 @@
+image:
+  repository: yourdockerhub/frontend
+  tag: latest
+
+replicaCount: 3
+
+service:
+  type: ClusterIP
+  port: 80
+
+containerPort: 80
